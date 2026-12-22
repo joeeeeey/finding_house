@@ -30,3 +30,7 @@ yarn start   # or npm start
 ```
 
 Open your browser at [http://localhost:3000](http://localhost:3000).
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
